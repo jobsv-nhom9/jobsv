@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobSV</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="robots" content="noindex, nofollow">
+  </head>
+<body>
+<header>
+  <div class="khung thanh-menu">
+    <a class="logo" href="#">JobSV</a>
+    <nav>
+      <a href="#viec-lam">Việc làm</a>
+      <a href="#nganh-nghe">Ngành nghề</a>
+      <a href="#cam-nang">Cẩm nang</a>
+      <a href="#" id="nut-dang-tin">Đăng tin</a>
+      <a href="#" id="nut-dang-nhap">Đăng nhập</a>
+    </nav>
+  </div>
+</header>
+  <section class="hero">
+        <div class="khung">
+            <h1>Tìm việc làm phù hợp với sinh viên</h1>
+            <p>Tin việc làm part-time, full-time cho học sinh, sinh viên tại Hà Nội, được nhóm xác minh trước khi đăng.</p>
+        <div class="o-tim-kiem">
+            <input id="o-tu-khoa" type="text" placeholder="Vị trí, kỹ năng hoặc đơn vị tuyển dụng">
+                <select id="o-dia-diem">
+                    <option value="">Tất cả địa điểm</option>
+                    <option value="Vĩnh Yên">Vĩnh Yên</option>
+                    <option value="Hà Nội">Hà Nội</option>
+                    <option value="Online">Online</option>
+                </select>
+            <button id="nut-tim" type="button">Tìm kiếm</button>
+         </div>
+        </div>
+    </section>
+  <main>
+    <section class="thong-ke" id="thong-ke" hidden>
+  <div><strong data-dem="tin">0</strong><span>tin đang tuyển</span></div>
+  <div><strong data-dem="xacminh">0</strong><span>đơn vị đã xác minh</span></div>
+  <div><strong data-dem="khuvuc">0</strong><span>khu vực có việc</span></div>
+</section>
+    <section id="nganh-nghe">
+  <h2>Ngành nghề phổ biến</h2>
+  <div class="luoi-nganh">
+    <div id="gioi-thieu-nganh" class="gioi-thieu" hidden></div>
+    <a class="o-nganh" href="#" data-nganh="Gia sư">
+      <span class="bieu-tuong">📚</span>
+      <strong>Gia sư</strong>
+      <small>Dạy kèm theo giờ</small>
+    </a>
+    <a class="o-nganh" href="#" data-nganh="Dịch vụ, phục vụ">
+      <span class="bieu-tuong">☕</span>
+      <strong>Dịch vụ, phục vụ</strong>
+      <small>Quán ăn, cà phê, cửa hàng</small>
+    </a>
+    <a class="o-nganh" href="#" data-nganh="Thực tập">
+      <span class="bieu-tuong">💼</span>
+      <strong>Thực tập</strong>
+      <small>Tích lũy kinh nghiệm</small>
+    </a>
+    <a class="o-nganh" href="#" data-nganh="Thiết kế, truyền thông">
+      <span class="bieu-tuong">🎨</span>
+      <strong>Thiết kế, truyền thông</strong>
+      <small>Đồ họa, nội dung, video</small>
+    </a>
+    <a class="o-nganh" href="#" data-nganh="Bán hàng">
+      <span class="bieu-tuong">🛒</span>
+      <strong>Bán hàng</strong>
+      <small>Cửa hàng, bán hàng online</small>
+    </a>
+    <a class="o-nganh" href="#" data-nganh="Nhập liệu, văn phòng">
+      <span class="bieu-tuong">💻</span>
+      <strong>Nhập liệu, văn phòng</strong>
+      <small>Làm theo giờ, làm từ xa</small>
+    </a>
+    <a class="o-nganh" href="#" data-nganh="Khác">
+      <span class="bieu-tuong">🧩</span>
+      <strong>Khác</strong>
+      <small>Các ngành còn lại</small>
+    </a>
+  </div>
+</section>
+    <section id="viec-lam">
+      <h2>Việc làm mới nhất</h2>
+      <p class="dem-tin" id="dem-tin"></p>
+      <label><input type="checkbox" id="chi-xm"> Chỉ hiện tin đã xác minh</label>
+      <div id="danh-sach"></div>
+    </section>
+    <section id="cam-nang">
+  <h2>Cẩm nang tìm việc an toàn</h2>
+  <div class="luoi-cam-nang" id="luoi-cam-nang"></div>
+</section>
+  </main>
+
+  <footer>
+    <p>Dự án của nhóm 9 - Bá khí, lớp 76DCQT23.</p>
+  </footer>
+  <dialog id="hop-chi-tiet">
+  <div class="chi-tiet">
+    <div id="noi-dung-chi-tiet"></div>
+    <button type="button" id="nut-dong" class="nut-dong">Đóng</button>
+  </div>
+</dialog>
+<dialog id="hop-dang-nhap">
+  <form class="chi-tiet" id="form-dang-nhap">
+    <p class="mo-phong">Bản mô phỏng: không lưu và không gửi dữ liệu đi đâu.</p>
+    <h2>Đăng nhập</h2>
+    <p id="ghi-chu-dang-nhap"></p>
+    <p class="phu">Bản thật sẽ dùng đăng nhập bằng tài khoản Google, nhóm không tự lưu mật khẩu.</p>
+    <div class="hang-nut">
+      <button type="submit" class="nut-chinh">Tiếp tục với Google (mô phỏng)</button>
+      <button type="button" class="nut-phu" data-dong>Hủy</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="hop-nop-cv">
+  <form class="chi-tiet form-mo-phong">
+    <p class="mo-phong">Bản mô phỏng: không lưu và không gửi dữ liệu đi đâu. Đừng nhập thông tin thật.</p>
+    <h2>Nộp CV</h2>
+    <label>Họ và tên <input type="text" required placeholder="Nguyễn Văn A (tên giả)"></label>
+    <label>Vị trí ứng tuyển <input type="text" id="cv-vi-tri" readonly></label>
+    <label>Tệp CV (PDF) <input type="file" accept=".pdf" required></label>
+    <p class="phu">Tệp chỉ nằm trong trình duyệt của bạn, không được tải lên đâu cả. Khi làm CV thật, đừng đưa số CCCD hay địa chỉ nhà chi tiết.</p>
+    <label class="dong-tick"><input type="checkbox" required> Tôi đồng ý chia sẻ CV này với đơn vị tuyển dụng của tin trên.</label>
+    <div class="hang-nut">
+      <button type="submit" class="nut-chinh">Gửi CV (mô phỏng)</button>
+      <button type="button" class="nut-phu" data-dong>Đóng</button>
+    </div>
+    <p class="thong-bao-ok" hidden>Đã gửi (mô phỏng). Bản thật sẽ chuyển CV thẳng tới nhà tuyển dụng, nhóm không lưu CV. Dữ liệu bạn vừa nhập không được lưu ở đâu cả.</p>
+  </form>
+</dialog>
+<dialog id="hop-dang-tin" class="hop-rong">
+  <div class="chi-tiet">
+    <p class="mo-phong">Biểu mẫu thật: thông tin bạn gửi sẽ được nhóm nhận. Trong giai đoạn thử nghiệm, hãy điền thông tin giả.</p>
+    <iframe class="khung-form" loading="lazy"
+      title="Biểu mẫu đăng tin tuyển dụng"
+      src="https://docs.google.com/forms/d/e/1FAIpQLScln3vowpyUyQeLcsyg7KaPLinF6AQZypcKRN-BsNYHNNAkDw/viewform?embedded=true" width="640" height="2924" frameborder="0" marginheight="0" marginwidth="0">Đang tải…</iframe>"></iframe>
+    <div class="hang-nut">
+      <a class="nut-phu" href="https://docs.google.com/forms/d/e/1FAIpQLScln3vowpyUyQeLcsyg7KaPLinF6AQZypcKRN-BsNYHNNAkDw/viewform?usp=publish-editor" target="_blank" rel="noopener">Mở biểu mẫu trong tab mới</a>
+      <button type="button" class="nut-phu" data-dong>Đóng</button>
+    </div>
+  </div>
+</dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
